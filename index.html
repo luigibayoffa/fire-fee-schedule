@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fire Inspection Fee Schedule</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="header">
+    <h1>Fire Inspection Fee Schedule</h1>
+  </div>
+
+  <div id="content">
+    <form id="feeForm">
+      <table>
+        <tr>
+          <td colspan="2" class="section-title">Select a Category</td>
+        </tr>
+        <tr>
+          <td colspan="2" align="center">
+            <select id="category" onchange="showFields()">
+              <option value="">-- Select --</option>
+              <option value="1">Residential (Multiple Dwellings)</option>
+              <option value="2">Commercial</option>
+              <option value="3">Mixed Use</option>
+              <option value="4">Place of Public Assembly</option>
+              <option value="5">Mobile Food Prep Vehicle</option>
+              <option value="6">Additional Inspection/Test</option>
+              <option value="7">Other Fees</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2" id="inputs" align="center">
+            <!-- Dynamic inputs appear here -->
+          </td>
+        </tr>
+
+        <tr>
+          <td class="label">Grease Traps:</td>
+          <td><input type="number" id="grease" value="0"></td>
+        </tr>
+        <tr>
+          <td class="label">Sump Pumps:</td>
+          <td><input type="number" id="sump" value="0"></td>
+        </tr>
+
+        <tr>
+          <td colspan="2" align="center">
+            <button type="button" onclick="calculateFee()">Calculate</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2" id="output" class="output" align="center">
+            <!-- Result appears here -->
+          </td>
+        </tr>
+      </table>
+    </form>
+  </div>
+
+  <div id="footer">
+    <p>© 2025 Inspection Fee Schedule</p>
+  </div>
+
+  <script src="fee_calc.js"></script>
+</body>
+</html>
